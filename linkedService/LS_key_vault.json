@@ -1,0 +1,10 @@
+{
+	"name": "LS_key_vault",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://Humanakeyvault.vault.azure.net/"
+		}
+	}
+}
