@@ -151,7 +151,7 @@
 							"value": "@activity('read table details').output.firstRow.bronze_table_name",
 							"type": "Expression"
 						},
-						"landing _timestamp": {
+						"landing_timestamp": {
 							"value": "@variables('start_time')",
 							"type": "Expression"
 						}
